@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Campus Lost and Found Portal - report, search and claim lost items.">
+  <title>Report Item | Campus Lost &amp; Found</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="container">
+    <div class="panel form-wide">
+      <h2 id="formTitle">Report an item</h2>
+      <div id="msg"></div>
+      <form id="itemForm" novalidate>
+        <div class="field"><label>Listing type</label>
+          <div class="radio-row">
+            <label><input type="radio" name="type" value="lost" checked> I lost it</label>
+            <label><input type="radio" name="type" value="found"> I found it</label>
+          </div></div>
+        <div class="field"><label for="title">Item name</label><input id="title" name="title" type="text" maxlength="80" required><div class="error" id="titleErr"></div></div>
+        <div id="dupBox"></div>
+        <div class="field"><label for="category">Category</label><select id="category" name="category" required><option value="">Select a category</option></select><div class="error" id="categoryErr"></div></div>
+        <div class="field"><label for="description">Description</label><textarea id="description" name="description" maxlength="1000" required placeholder="Colour, brand, marks, contents..."></textarea><div class="error" id="descriptionErr"></div></div>
+        <div class="field"><label for="location">Location</label><input id="location" name="location" type="text" maxlength="100" required placeholder="e.g. Central Library, Block A"><div class="error" id="locationErr"></div></div>
+        <div class="field"><label for="date">Date</label><input id="date" name="date" type="date" required><div class="error" id="dateErr"></div></div>
+        <div class="field"><label for="image">Image (optional, max 2 MB)</label><input id="image" name="image" type="file" accept="image/png,image/jpeg,image/webp,image/gif"><div class="error" id="imageErr"></div></div>
+        <button class="btn" type="submit" id="submitBtn">Submit report</button>
+      </form>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script type="module" src="js/report.js"></script>
+</body>
+</html>

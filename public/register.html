@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Campus Lost and Found Portal - report, search and claim lost items.">
+  <title>Register | Campus Lost &amp; Found</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="container">
+    <div class="panel narrow">
+      <h2>Create an account</h2>
+      <div id="msg"></div>
+      <form id="registerForm" novalidate>
+        <div class="field"><label for="name">Full name</label><input id="name" type="text" required autocomplete="name"><div class="error" id="nameErr"></div></div>
+        <div class="field"><label for="email">Email</label><input id="email" type="email" required autocomplete="email"><div class="error" id="emailErr"></div></div>
+        <div class="field"><label for="password">Password (min 6 characters)</label><input id="password" type="password" required autocomplete="new-password"><div class="error" id="passErr"></div></div>
+        <div class="field"><label for="confirm">Confirm password</label><input id="confirm" type="password" required autocomplete="new-password"><div class="error" id="confirmErr"></div></div>
+        <button class="btn" type="submit" id="submitBtn">Register</button>
+      </form>
+      <p class="hint">Already registered? <a href="login.html">Login</a></p>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script type="module" src="js/register.js"></script>
+</body>
+</html>

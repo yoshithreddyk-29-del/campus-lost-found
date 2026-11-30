@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Campus Lost and Found Portal - report, search and claim lost items.">
+  <title>Home | Campus Lost &amp; Found</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <section class="hero">
+    <div class="container">
+      <h1>Lost something on campus? Found something?</h1>
+      <p>Report it, search listings and claim what's yours.</p>
+      <div class="btn-row">
+        <a class="btn light" href="report.html?type=lost">I lost an item</a>
+        <a class="btn light" href="report.html?type=found">I found an item</a>
+      </div>
+    </div>
+  </section>
+  <main class="container">
+    <form id="filterForm" class="filters" role="search" aria-label="Search listings">
+      <div><label for="search">Keyword</label><input id="search" type="search" placeholder="e.g. charger, keys"></div>
+      <div><label for="type">Listing type</label>
+        <select id="type"><option value="">All</option><option value="lost">Lost</option><option value="found">Found</option></select></div>
+      <div><label for="category">Category</label><select id="category"><option value="">All</option></select></div>
+      <div><label for="location">Location</label><input id="location" type="text" placeholder="e.g. Library"></div>
+      <div><label for="sort">Sort by date</label>
+        <select id="sort"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="title">Name (A-Z)</option></select></div>
+      <div><button class="btn" type="submit">Search</button> <button class="btn secondary" type="reset" id="resetBtn">Reset</button></div>
+    </form>
+    <h2 id="resultsTitle">Recently reported items</h2>
+    <div id="msg"></div>
+    <section id="items" class="grid" aria-live="polite"></section>
+    <div class="pager" id="pager"></div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script type="module" src="js/home.js"></script>
+</body>
+</html>

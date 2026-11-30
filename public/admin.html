@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Campus Lost and Found Portal - report, search and claim lost items.">
+  <title>Admin | Campus Lost &amp; Found</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="container">
+    <h2>Admin Dashboard</h2>
+    <div id="msg"></div>
+    <div id="stats" class="stats"></div>
+    <div id="charts" class="charts"></div>
+    <div class="tabs">
+      <button type="button" data-tab="items" class="active">All listings</button>
+      <button type="button" data-tab="claims">All claims</button>
+      <button type="button" data-tab="users">Users</button>
+    </div>
+    <div id="tabContent"></div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>

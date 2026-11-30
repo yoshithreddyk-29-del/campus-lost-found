@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Campus Lost and Found Portal - report, search and claim lost items.">
+  <title>Login | Campus Lost &amp; Found</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="container">
+    <div class="panel narrow">
+      <h2>Login</h2>
+      <div id="msg"></div>
+      <form id="loginForm" novalidate>
+        <div class="field"><label for="email">Email</label><input id="email" type="email" required autocomplete="email"><div class="error" id="emailErr"></div></div>
+        <div class="field"><label for="password">Password</label><input id="password" type="password" required autocomplete="current-password"><div class="error" id="passErr"></div></div>
+        <button class="btn" type="submit" id="submitBtn">Login</button>
+      </form>
+      <p class="hint">No account? <a href="register.html">Register here</a></p>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script type="module" src="js/login.js"></script>
+</body>
+</html>
